@@ -7150,7 +7150,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om070.jpeg",
     ],
 
-    estado: "Agotada",
+    estado: "Disponible",
   },
   {
     id: 276,
@@ -7955,5 +7955,4 @@ const monturas = [
 
     estado: "Disponible",
   },
-
 ];
