@@ -7213,7 +7213,7 @@ const monturas = [
 
     color: ["Cafe"],
 
-    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.  
+    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
     "Cafe": "imagenes/monturas/otras-marcas/om075.jpeg",
 },
