@@ -7954,4 +7954,5 @@ const monturas = [
 
     estado: "Disponible",
   },
+  
 ];
