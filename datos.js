@@ -7954,5 +7954,30 @@ const monturas = [
 
     estado: "Disponible",
   },
+  {
+    id: 298,
+
+    marca: "Ray-Ban",
+
+    nombre: "Ray-Ban Sol",
+
+    referencia: "RB050",
+
+    color: ["Verde"],
+
+    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
+    imagenesPorColor: {
+    "Verde": "imagenes/monturas/rayban/rb050.jpeg",
+},
+
+    categorias: ["ray-ban", "clasicas", "sol", "unisex", "hombre", "mujer"],
+
+    imagenes: [
+      "imagenes/monturas/rayban/rb050.jpeg",
+      "imagenes/monturas/rayban/rb051.jpeg",
+    ],
+
+    estado: "Disponible",
+  },
   
 ];
