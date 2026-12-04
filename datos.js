@@ -12,7 +12,7 @@ const monturas = [
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Cafe": "imagenes/monturas/rayban/rb001.jpeg",
+    "Cafe": "imagenes/monturas/rayban/rb001.jpg",
     "Negro": "imagenes/monturas/rayban/rb003.jpeg",
     "Carey": "imagenes/monturas/rayban/rb027.jpeg"
 },
