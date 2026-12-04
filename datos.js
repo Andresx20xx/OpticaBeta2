@@ -2878,7 +2878,7 @@ const monturas = [
 
     imagenes: [
       "imagenes/monturas/otras-marcas/om059.jpeg",
-      "imagenes/monturas/otras-marcas/om060.jpeg",
+      "imagenes/monturas/otras-marcas/om060.jpeg"
     ],
 
     estado: "Disponible",
