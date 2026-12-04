@@ -67,28 +67,26 @@ const monturas = [
 
     marca: "Ray-Ban",
 
-    nombre: "Ray-Ban JUSTIN",
+    nombre: "Ray-Ban",
 
-    referencia: "RB003",
+    referencia: "RB052",
 
     color: ["Azul", "Negro", "Rojo"],
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Azul": "imagenes/monturas/rayban/rb007.jpeg",
-    "Negro": "imagenes/monturas/rayban/rb011.jpeg",
-    "Rojo": "imagenes/monturas/rayban/rb041.jpeg"
+    "Azul": "imagenes/monturas/rayban/rb052.jpeg",
+    "Negro": "imagenes/monturas/rayban/rb051.jpeg",
+    "Rojo": "imagenes/monturas/rayban/rb050.jpeg"
 },
 
     categorias: ["ray-ban", "deportivas", "unisex", "hombre", "mujer", "sol"],
 
     imagenes: [
-      "imagenes/monturas/rayban/rb007.jpeg",
-      "imagenes/monturas/rayban/rb008.jpeg",
-      "imagenes/monturas/rayban/rb011.jpeg",
-      "imagenes/monturas/rayban/rb012.jpeg",
-      "imagenes/monturas/rayban/rb041.jpeg",
-      "imagenes/monturas/rayban/rb042.jpeg",
+      "imagenes/monturas/rayban/rb052.jpeg",
+      "imagenes/monturas/rayban/rb051.jpeg",
+      "imagenes/monturas/rayban/rb050.jpeg",
+      
     ],
 
     estado: "agotado",
