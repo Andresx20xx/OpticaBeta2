@@ -2907,7 +2907,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om062.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotado",
   },
 
   {
@@ -3794,7 +3794,7 @@ const monturas = [
       "imagenes/monturas/hombre/oe024.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotado",
   },
 
   {
@@ -5591,7 +5591,7 @@ const monturas = [
       "imagenes/monturas/ciclismo/cc004.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotado",
   },
 
   {
@@ -7225,7 +7225,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om076.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotado",
   },
   {
     id: 279,
@@ -7954,4 +7954,5 @@ const monturas = [
 
     estado: "Disponible",
   },
+  
 ];
