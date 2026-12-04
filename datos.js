@@ -7942,7 +7942,7 @@ const monturas = [
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Verde": "imagenes/monturas/hombre/oe097.jpeg"
+    "Verde": "imagenes/monturas/hombre/oe097.jpeg",
 },
 
     categorias: ["eyeon-hombre", "oftalmica", "hombre"],
@@ -7954,5 +7954,30 @@ const monturas = [
 
     estado: "Disponible",
   },
+{
+  id: 308,
   
+  marca: "rayban",
+
+  nombre: "lentes de sol",
+
+  referencia: "RB050",
+
+  color: [Negro],
+
+  // FOTO DE CADA COLOR: cambia aqui la imagen cuando quieras.
+  imagenesPorColor: {
+  "negro": "imagenes/monturas/rayban/rb050.jpeg",
+},
+
+  categorias: ["eyeon-hombre", "gafas de sol", "hombre"],
+
+  imagenes: [
+    "imagenes/monturas/rayban/rb050.jpeg",
+    "imagenes/monturas/rayban/rb051.jpeg",
+  ],
+
+  estado: "Disponible"
+},
+
 ];
