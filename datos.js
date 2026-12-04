@@ -91,7 +91,7 @@ const monturas = [
       "imagenes/monturas/rayban/rb042.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "agotado",
   },
 
   {
@@ -810,7 +810,7 @@ const monturas = [
       "imagenes/monturas/oakley/ok032.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotado",
   },
 
   {
@@ -890,7 +890,7 @@ const monturas = [
       "imagenes/monturas/oakley/ok038.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -2515,7 +2515,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om032.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotando",
   },
 
   {
@@ -2672,7 +2672,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om044.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotado",
   },
 
   {
@@ -3195,7 +3195,7 @@ const monturas = [
       "imagenes/monturas/cartier/ca022.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotado",
   },
 
   {
