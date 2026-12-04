@@ -7954,5 +7954,31 @@ const monturas = [
 
     estado: "Disponible",
   },
+
+  {
+    id: 308,
+
+    marca: "RAYBAN",
+
+    nombre: "Oftalmica",
+
+    referencia: "rb052",
+
+    color: ["Verde"],
+
+    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
+    imagenesPorColor: {
+    "Verde": "imagenes/monturas/rayban/rb052.jpeg"
+},
+
+    categorias: ["ray-ban", "oftalmica", "hombre"],
+
+    imagenes: [
+      "imagenes/monturas/rayban/rb052.jpeg"
+    ],
+
+    estado: "Disponible",
+  },
   
 ];
+
