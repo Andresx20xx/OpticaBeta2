@@ -2115,7 +2115,7 @@ const monturas = [
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Carey": "imagenes/monturas/om001.jpeg"
+    "Carey": "imagenes/monturas/otras-marcas/om001.jpeg",
 },
 
     categorias: ["christian dior", "oftalmica", "hombre", "mujer", "unisex"],
