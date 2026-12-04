@@ -12,7 +12,7 @@ const monturas = [
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Cafe": "imagenes/monturas/rayban/rb001.jpg",
+    "Cafe": "imagenes/monturas/rayban/rb001.jpeg",
     "Negro": "imagenes/monturas/rayban/rb003.jpeg",
     "Carey": "imagenes/monturas/rayban/rb027.jpeg"
 },
@@ -2115,7 +2115,7 @@ const monturas = [
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Carey": "imagenes/monturas/otras-marcas/om001",
+    "Carey": "imagenes/monturas/otras-marcas/om001.jpeg"
 },
 
     categorias: ["christian dior", "oftalmica", "hombre", "mujer", "unisex"],
@@ -7942,7 +7942,7 @@ const monturas = [
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Verde": "imagenes/monturas/hombre/oe097.jpeg",
+    "Verde": "imagenes/monturas/hombre/oe097.jpeg"
 },
 
     categorias: ["eyeon-hombre", "oftalmica", "hombre"],
@@ -7954,64 +7954,5 @@ const monturas = [
 
     estado: "Disponible",
   },
-{
-  id: 308,
   
-  marca: "rayban",
-
-  nombre: "lentes de sol",
-
-  referencia: "RB050",
-
-  color: [Negro],
-
-  // FOTO DE CADA COLOR: cambia aqui la imagen cuando quieras.
-  imagenesPorColor: {
-  "negro": "imagenes/monturas/rayban/rb050.jpeg",
-},
-
-  categorias: ["Rayban", "gafas de sol", "hombre"],
-
-  imagenes: [
-    "imagenes/monturas/rayban/rb050.jpeg",
-    "imagenes/monturas/rayban/rb051.jpeg",
-  ],
-
-  estado: "Disponible"
-},
-{
-  id: 309,
-
-  marcas: "Oftalmica",
-
-  nombre: "Oakley",
-
-  referencia: "ok068",
-
-  color: ["negra-azul"],
-
-  // FOTO DE CADA COLOR: cambiar aqui la imagen cuando quieran.
-  imagenesPorColor: {
-    "negra-azul": "imagenes/monturas/oakley/ok068.jpeg"
-  },
-
-    categorias: ["oakley", "gafas de sol", "hombre"],
-
-    imagenes: [
-      "imagenes/monturas/oakley/ok068.jpeg",
-      "imagenes/monturas/oakley/ok067.jpeg",
-      "imagenes/monturas/oakley/ok066.jpeg",
-    ],
-
-    estado: "Disponible",
-  },
-
-  
-
-
-
-
-
-}
-
 ];
