@@ -7075,7 +7075,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 271,
 
@@ -7102,7 +7101,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 273,
 
@@ -7129,7 +7127,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 275,
 
@@ -7155,7 +7152,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 276,
 
@@ -7181,7 +7177,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 277,
 
@@ -7207,7 +7202,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 278,
 
@@ -7233,7 +7227,6 @@ const monturas = [
 
     estado: "Agotado",
   },
-
   {
     id: 279,
 
@@ -7259,7 +7252,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 280,
 
@@ -7285,7 +7277,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 281,
 
@@ -7311,7 +7302,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 282,
 
@@ -7337,7 +7327,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 283,
 
@@ -7363,7 +7352,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 284,
 
@@ -7389,7 +7377,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 285,
 
@@ -7415,7 +7402,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 286,
 
@@ -7441,7 +7427,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 287,
 
@@ -7467,7 +7452,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 288,
 
@@ -7493,7 +7477,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 289,
 
@@ -7519,7 +7502,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 290,
 
@@ -7545,7 +7527,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 291,
 
@@ -7572,7 +7553,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 292,
 
@@ -7598,7 +7578,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 293,
 
@@ -7624,7 +7603,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 294,
 
@@ -7650,7 +7628,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 295,
 
@@ -7676,7 +7653,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 296,
 
@@ -7702,7 +7678,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 297,
 
@@ -7728,7 +7703,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 298,
 
@@ -7754,7 +7728,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 299,
 
@@ -7780,7 +7753,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 300,
 
@@ -7806,7 +7778,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 301,
 
@@ -7832,7 +7803,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 302,
 
@@ -7858,7 +7828,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 303,
 
@@ -7884,7 +7853,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 304,
 
@@ -7910,7 +7878,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 305,
 
@@ -7936,7 +7903,6 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   {
     id: 306,
 
@@ -7988,33 +7954,5 @@ const monturas = [
 
     estado: "Disponible",
   },
-
   
-
-  {
-    id: 298,
-
-    marca: "Ray-Ban",
-
-    nombre: "Ray-Ban Sol",
-
-    referencia: "RB050",
-
-    color: ["Verde"],
-
-    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
-    imagenesPorColor: {
-    "Negras": "imagenes/monturas/rayban/rb050.jpeg",
-},
-
-    categorias: ["ray-ban", "clasicas", "sol", "unisex", "hombre", "mujer"],
-
-    imagenes: [
-      "imagenes/monturas/rayban/rb050.jpeg",
-      "imagenes/monturas/rayban/rb051.jpeg",
-    ],
-
-    estado: "Disponible",
-  },
-
 ];
