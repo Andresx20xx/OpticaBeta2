@@ -7955,29 +7955,5 @@ const monturas = [
 
     estado: "Disponible",
   },
-  {
-    id: 308,
 
-    marca: "Oakley",
-
-    nombre: "Oftalmica",
-
-    referencia: "OK058",
-
-    color: ["NEGRO"],
-
-    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
-    imagenesPorColor: {
-    "Verde": "imagenes/monturas/hombre/oe097.jpeg"
-},
-
-    categorias: ["eyeon-hombre", "oftalmica", "hombre"],
-
-    imagenes: [
-      "imagenes/monturas/raybam/ok058.jpeg",
-      "imagenes/monturas/raybam/ok060.jpeg",
-    ],
-
-    estado: "Disponible",
-  },
 ];
