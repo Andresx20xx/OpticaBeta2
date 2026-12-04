@@ -8004,7 +8004,7 @@ const monturas = [
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Verde": "imagenes/monturas/otras-marcas/om125.jpeg",
+    "Negras": "imagenes/monturas/rayban/rb050.jpeg",
 },
 
     categorias: ["ray-ban", "clasicas", "sol", "unisex", "hombre", "mujer"],
