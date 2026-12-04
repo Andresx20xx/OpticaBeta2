@@ -7970,7 +7970,7 @@ const monturas = [
   "negro": "imagenes/monturas/rayban/rb050.jpeg",
 },
 
-  categorias: ["eyeon-hombre", "gafas de sol", "hombre"],
+  categorias: ["Rayban", "gafas de sol", "hombre"],
 
   imagenes: [
     "imagenes/monturas/rayban/rb050.jpeg",
@@ -7995,7 +7995,7 @@ const monturas = [
     "negra-azul": "imagenes/monturas/oakley/ok068.jpeg"
   },
 
-    categorias: ["eyeon-oakley", "gafas de sol", "hombre"],
+    categorias: ["oakley", "gafas de sol", "hombre"],
 
     imagenes: [
       "imagenes/monturas/oakley/ok068.jpeg",
@@ -8005,7 +8005,7 @@ const monturas = [
 
     estado: "Disponible",
   },
-  
+
   
 
 
