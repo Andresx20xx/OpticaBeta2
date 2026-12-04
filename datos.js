@@ -91,7 +91,7 @@ const monturas = [
       "imagenes/monturas/rayban/rb042.jpeg",
     ],
 
-    estado: "agotado",
+    estado: "Disponible",
   },
 
   {
@@ -810,7 +810,7 @@ const monturas = [
       "imagenes/monturas/oakley/ok032.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -890,7 +890,7 @@ const monturas = [
       "imagenes/monturas/oakley/ok038.jpeg",
     ],
 
-    estado: "Agotada",
+    estado: "Disponible",
   },
 
   {
@@ -2515,7 +2515,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om032.jpeg",
     ],
 
-    estado: "Agotando",
+    estado: "Disponible",
   },
 
   {
@@ -2672,7 +2672,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om044.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -2907,7 +2907,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om062.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -3195,7 +3195,7 @@ const monturas = [
       "imagenes/monturas/cartier/ca022.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -3794,7 +3794,7 @@ const monturas = [
       "imagenes/monturas/hombre/oe024.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -5591,7 +5591,7 @@ const monturas = [
       "imagenes/monturas/ciclismo/cc004.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -7225,7 +7225,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om076.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
   {
     id: 279,
@@ -7930,7 +7930,6 @@ const monturas = [
   },
 
   {
-
     id: 307,
 
     marca: "Eyeon",
