@@ -67,26 +67,28 @@ const monturas = [
 
     marca: "Ray-Ban",
 
-    nombre: "Ray-Ban",
+    nombre: "Ray-Ban JUSTIN",
 
-    referencia: "RB052",
+    referencia: "RB003",
 
     color: ["Azul", "Negro", "Rojo"],
 
     // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
     imagenesPorColor: {
-    "Azul": "imagenes/monturas/rayban/rb052.jpeg",
-    "Negro": "imagenes/monturas/rayban/rb051.jpeg",
-    "Rojo": "imagenes/monturas/rayban/rb050.jpeg"
+    "Azul": "imagenes/monturas/rayban/rb007.jpeg",
+    "Negro": "imagenes/monturas/rayban/rb011.jpeg",
+    "Rojo": "imagenes/monturas/rayban/rb041.jpeg"
 },
 
     categorias: ["ray-ban", "deportivas", "unisex", "hombre", "mujer", "sol"],
 
     imagenes: [
-      "imagenes/monturas/rayban/rb052.jpeg",
-      "imagenes/monturas/rayban/rb051.jpeg",
-      "imagenes/monturas/rayban/rb050.jpeg",
-      
+      "imagenes/monturas/rayban/rb007.jpeg",
+      "imagenes/monturas/rayban/rb008.jpeg",
+      "imagenes/monturas/rayban/rb011.jpeg",
+      "imagenes/monturas/rayban/rb012.jpeg",
+      "imagenes/monturas/rayban/rb041.jpeg",
+      "imagenes/monturas/rayban/rb042.jpeg",
     ],
 
     estado: "agotado",
@@ -2905,7 +2907,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om062.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -3792,7 +3794,7 @@ const monturas = [
       "imagenes/monturas/hombre/oe024.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -5589,7 +5591,7 @@ const monturas = [
       "imagenes/monturas/ciclismo/cc004.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -7223,7 +7225,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om076.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
   {
     id: 279,
@@ -7952,31 +7954,4 @@ const monturas = [
 
     estado: "Disponible",
   },
-
-  {
-    id: 308,
-
-    marca: "RAYBAN",
-
-    nombre: "Oftalmica",
-
-    referencia: "rb052",
-
-    color: ["Verde"],
-
-    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
-    imagenesPorColor: {
-    "Verde": "imagenes/monturas/rayban/rb052.jpeg"
-},
-
-    categorias: ["ray-ban", "oftalmica", "hombre"],
-
-    imagenes: [
-      "imagenes/monturas/rayban/rb052.jpeg"
-    ],
-
-    estado: "Disponible",
-  },
-  
 ];
-
