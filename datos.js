@@ -7979,5 +7979,39 @@ const monturas = [
 
   estado: "Disponible"
 },
+{
+  id: 309,
+
+  marcas: "Oftalmica",
+
+  nombre: "Oakley",
+
+  referencia: "ok068",
+
+  color: ["negra-azul"],
+
+  // FOTO DE CADA COLOR: cambiar aqui la imagen cuando quieran.
+  imagenesPorColor: {
+    "negra-azul": "imagenes/monturas/oakley/ok068.jpeg"
+  },
+
+    categorias: ["eyeon-oakley", "gafas de sol", "hombre"],
+
+    imagenes: [
+      "imagenes/monturas/oakley/ok068.jpeg",
+      "imagenes/monturas/oakley/ok067.jpeg",
+      "imagenes/monturas/oakley/ok066.jpeg",
+    ],
+
+    estado: "Disponible",
+  },
+  
+  
+
+
+
+
+
+}
 
 ];
