@@ -91,7 +91,7 @@ const monturas = [
       "imagenes/monturas/rayban/rb042.jpeg",
     ],
 
-    estado: "agotado",
+    estado: "Agotada",
   },
 
   {
@@ -411,7 +411,7 @@ const monturas = [
       "imagenes/monturas/oakley/ok002.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -810,7 +810,7 @@ const monturas = [
       "imagenes/monturas/oakley/ok032.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Agotada",
   },
 
   {
@@ -890,7 +890,7 @@ const monturas = [
       "imagenes/monturas/oakley/ok038.jpeg",
     ],
 
-    estado: "Agotada",
+    estado: "Disponible",
   },
 
   {
@@ -1072,7 +1072,7 @@ const monturas = [
       "imagenes/monturas/oakley/ok052.jpeg",
     ],
 
-    estado: "Agotada",
+    estado: "Disponible",
   },
 
   {
@@ -1257,7 +1257,7 @@ const monturas = [
       "imagenes/modelos/md001.jpeg"
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -1361,7 +1361,7 @@ const monturas = [
       "imagenes/monturas/diesel/ds008.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -1569,7 +1569,7 @@ const monturas = [
       "imagenes/monturas/tommy/tm006.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -1811,7 +1811,7 @@ const monturas = [
       "imagenes/monturas/prada/pd002.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -1889,7 +1889,7 @@ const monturas = [
       "imagenes/monturas/prada/pd008.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -2125,7 +2125,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om002.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -2151,7 +2151,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om004.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -2203,7 +2203,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om008.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -2515,7 +2515,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om032.jpeg",
     ],
 
-    estado: "Agotando",
+    estado: "Agotada",
   },
 
   {
@@ -2672,7 +2672,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om044.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Agotada",
   },
 
   {
@@ -2907,7 +2907,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om062.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Agotada",
   },
 
   {
@@ -3326,7 +3326,7 @@ const monturas = [
       "imagenes/monturas/cartier/ca032.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -3456,7 +3456,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om064.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Agotada",
   },
 
   {
@@ -3482,7 +3482,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om066.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Disponible",
   },
 
   {
@@ -3794,7 +3794,7 @@ const monturas = [
       "imagenes/monturas/hombre/oe024.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Agotada",
   },
 
   {
@@ -5565,7 +5565,7 @@ const monturas = [
       "imagenes/monturas/ciclismo/cc002.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -5591,7 +5591,7 @@ const monturas = [
       "imagenes/monturas/ciclismo/cc004.jpeg",
     ],
 
-    estado: "Agotado",
+    estado: "Agotada",
   },
 
   {
@@ -5617,7 +5617,7 @@ const monturas = [
       "imagenes/monturas/ciclismo/cc006.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -6267,7 +6267,7 @@ const monturas = [
       "imagenes/monturas/hombre/oe082.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -6865,7 +6865,7 @@ const monturas = [
       "imagenes/monturas/mujer/ey102.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
 
   {
@@ -7150,7 +7150,7 @@ const monturas = [
       "imagenes/monturas/otras-marcas/om070.jpeg",
     ],
 
-    estado: "Disponible",
+    estado: "Agotada",
   },
   {
     id: 276,
@@ -7213,7 +7213,8 @@ const monturas = [
 
     color: ["Cafe"],
 
-    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.
+    // FOTO DE CADA COLOR: cambia aquí la imagen cuando quieras.  
+
     imagenesPorColor: {
     "Cafe": "imagenes/monturas/otras-marcas/om075.jpeg",
 },
@@ -7954,5 +7955,4 @@ const monturas = [
 
     estado: "Disponible",
   },
-  
 ];
